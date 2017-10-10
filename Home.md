@@ -1,2 +1,1 @@
 Welcome to the STAPP-Firebase-ChatApp-Android wiki! IT helps User to understand real time data usage and how to change the code as needed !! 
-![](https://github.com/nguyenvulebinh/rivchat/blob/master/Screenshot_2017-01-06-09-13-10.png)
