@@ -1,1 +1,2 @@
-![](https://www.facebook.com/Wethefu/videos/1986638574885252/?comment_id=1986680108214432&notif_id=1507663218707654&notif_t=comment_mention&ref=notif)Welcome to the STAPP-Firebase-ChatApp-Android wiki! IT helps User to understand real time data usage and how to change the code as needed !! 
+Welcome to the STAPP-Firebase-ChatApp-Android wiki! IT helps User to understand real time data usage and how to change the code as needed !! 
+![](https://github.com/nguyenvulebinh/rivchat/blob/master/Screenshot_2017-01-06-09-13-10.png)
